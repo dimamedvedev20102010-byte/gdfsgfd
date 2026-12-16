@@ -1,0 +1,21 @@
+{
+  "creativetab.slayhall_tab": "SLAY Зал и Сцена",
+  "block.slayhall.hall_black_panel": "Чёрная стеновая панель зала",
+  "block.slayhall.hall_black_floor": "Глянцевый чёрный пол зала",
+  "block.slayhall.orange_runway_block": "Оранжевая дорожка (пол)",
+  "block.slayhall.stage_edge_led": "Край сцены с LED-подсветкой",
+  "block.slayhall.stage_step_led": "Ступенька сцены с LED-подсветкой",
+  "block.slayhall.stage_truss": "Металлическая ферма сцены",
+  "block.slayhall.led_bar_light": "Светодиодная LED-балка",
+  "block.slayhall.ceiling_spotlight": "Потолочный прожектор (лучи вниз)",
+  "block.slayhall.gothic_led_panel": "Готическая LED-панель (арка)",
+  "block.slayhall.gothic_arch_pillar": "Готическая колонна арки",
+  "block.slayhall.screen_slay_panel": "Большой экран сцены SLAY",
+  "block.slayhall.screen_frame_gold": "Золотая рамка экрана",
+  "block.slayhall.crystal_heart_centerpiece": "Кристальное сердце SLAY (центр сцены)",
+  "block.slayhall.spiky_gold_chain": "Шипастая золотая цепь сцены",
+  "block.slayhall.banquet_table": "Банкетный стол (чёрная скатерть)",
+  "block.slayhall.banquet_chair": "Банкетный стул (золотая решётка)",
+  "block.slayhall.banquet_dishes": "Сервировка стола (тарелки и бокалы)",
+  "block.slayhall.table_number_stand": "Номерок на стол «7 SLAY»"
+}

@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "slayhall:block/screen_slay_panel",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "slayhall:block/screen_slay_panel",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "slayhall:block/screen_slay_panel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "slayhall:block/screen_slay_panel",
+      "y": 270
+    }
+  }
+}

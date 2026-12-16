@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "slayhall:block/table_number_stand",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "slayhall:block/table_number_stand",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "slayhall:block/table_number_stand",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "slayhall:block/table_number_stand",
+      "y": 270
+    }
+  }
+}

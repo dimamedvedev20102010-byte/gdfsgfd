@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "slayhall:block/crystal_heart_centerpiece",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "slayhall:block/crystal_heart_centerpiece",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "slayhall:block/crystal_heart_centerpiece",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "slayhall:block/crystal_heart_centerpiece",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "block/cube_bottom_top",
+  "textures": {
+    "top": "slayhall:block/hall_black_floor",
+    "bottom": "slayhall:block/hall_black_floor",
+    "side": "slayhall:block/stage_edge_led"
+  }
+}

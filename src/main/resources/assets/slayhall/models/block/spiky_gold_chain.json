@@ -1,0 +1,73 @@
+{
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "chain": "slayhall:block/spiky_chain",
+    "particle": "slayhall:block/spiky_chain"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        7.8
+      ],
+      "to": [
+        16,
+        16,
+        8.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#chain"
+        },
+        "south": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#chain"
+        }
+      }
+    },
+    {
+      "from": [
+        7.8,
+        0,
+        0
+      ],
+      "to": [
+        8.2,
+        16,
+        16
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#chain"
+        },
+        "west": {
+          "uv": [
+            16,
+            0,
+            0,
+            16
+          ],
+          "texture": "#chain"
+        }
+      }
+    }
+  ]
+}

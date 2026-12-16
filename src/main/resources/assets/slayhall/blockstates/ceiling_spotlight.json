@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "color=0": {
+      "model": "slayhall:block/ceiling_spotlight_0"
+    },
+    "color=1": {
+      "model": "slayhall:block/ceiling_spotlight_1"
+    },
+    "color=2": {
+      "model": "slayhall:block/ceiling_spotlight_2"
+    }
+  }
+}
