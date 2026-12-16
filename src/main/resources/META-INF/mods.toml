@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="slayhall"
+version="1.0.0"
+displayName="SLAY Awards — Hall & Stage Builder"
+description='''
+Architectural blocks, LED stage stairs, gothic glowing arches, overhead trusses and spotlights, crystal heart centerpiece, and banquet hall furniture to build the SLAY Awards venue!
+'''
+
+[[dependencies.slayhall]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.slayhall]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
